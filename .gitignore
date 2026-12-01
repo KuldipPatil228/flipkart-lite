@@ -1,0 +1,23 @@
+# Compiled class files & build outputs
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & local secrets
+.env
+.env.local
+*.log
